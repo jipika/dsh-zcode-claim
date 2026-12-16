@@ -16,7 +16,9 @@
     "lib",
     "cordis.patch.yml",
     "README.md",
-    "package.json"
+    "package.json",
+    "assets",
+    "LICENSE"
   ],
   "dsh": {
     "bundle": {
@@ -35,5 +37,10 @@
     "@deepseek-ai/cordis": ">=4.0.1",
     "@deepseek-ai/dsh-tools": ">=0.1.5-rc.1"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jipika/dsh-zcode-claim.git"
+  },
+  "homepage": "https://github.com/jipika/dsh-zcode-claim#readme"
 }
